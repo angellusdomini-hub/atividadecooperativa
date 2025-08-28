@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade: Cooperativismo no Paraná</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .correct-answer { color: #16a34a; font-weight: bold; }
+        .incorrect-answer { color: #dc2626; font-weight: bold; }
+        .incorrect-answer span { text-decoration: line-through; }
+        .fill-in-input {
+            width: 120px;
+            margin: 0 4px;
+            padding: 2px 4px;
+            text-align: center;
+            background-color: #f3f4f6; /* bg-gray-100 */
+            border-bottom-width: 2px;
+            border-color: #9ca3af; /* border-gray-400 */
+        }
+        .dark .fill-in-input {
+            background-color: #374151; /* dark:bg-gray-700 */
+        }
+        .fill-in-input:focus {
+            outline: none;
+            border-color: #22c55e; /* border-green-500 */
+        }
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #report, #report * {
+                visibility: visible;
+            }
+            #report {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-200 dark:bg-gray-900 text-gray-800 dark:text-gray-700">
+
+    <header class="bg-white dark:bg-gray-800 p-4 shadow-md">
+        <div class="container mx-auto text-center text-gray-700 dark:text-gray-300">
+            <h1 class="text-xl font-bold uppercase">Colégio Estadual do Campo Jorgina Batista de Paula</h1>
+            <p class="text-md">3º Ano, Ensino Médio - História Econômica do Paraná</p>
+            <div class="flex justify-center items-center flex-wrap gap-x-6 gap-y-2 mt-2 text-sm">
+                <span><strong>PROFESSOR:</strong> JOÃO PAULO</span>
+                <div class="flex items-center gap-2">
+                    <label for="trimestre" class="font-bold">TRIMESTRE:</label>
+                    <input type="text" id="trimestre" placeholder="Ex: 1º" class="w-20 text-center border-b-2 bg-transparent dark:border-gray-600 focus:outline-none focus:border-green-500">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto p-4 sm:p-8 max-w-4xl">
+        <main id="activity-form" class="space-y-8 bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-lg">
+            
+            <div class="text-center">
+                <h1 class="text-3xl font-bold text-green-600 dark:text-green-400">Atividade Avaliativa</h1>
+                <p class="text-lg mt-1 text-gray-600 dark:text-gray-300">Leia as questões e responda com atenção.</p>
+            </div>
+            
+            <div>
+                <label for="studentName" class="block text-lg font-semibold mb-2 text-gray-700 dark:text-gray-200">Nome do Aluno(a):</label>
+                <input type="text" id="studentName" placeholder="Digite seu nome completo aqui" class="w-full px-4 py-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+
+            <!-- Seção 1: Marque X -->
+            <section id="mcq-section">
+                <h2 class="text-2xl font-bold border-b-2 border-green-500 pb-2 mb-4 text-gray-700 dark:text-gray-200">1. Questões de Marque X</h2>
+                <div class="space-y-6">
+                    <!-- Q1 -->
+                    <div class="question-block"><p class="font-semibold mb-2">1. O texto define "Cooperar" como "agir em conjunto para um objetivo comum". Qual dos benefícios listados reflete diretamente essa ideia de união de esforços?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q1a" name="q1" value="a"><label for="q1a" class="ml-2">a) Gestão democrática.</label></div>
+                        <div><input type="radio" id="q1b" name="q1" value="b"><label for="q1b" class="ml-2">b) Interesse pela comunidade.</label></div>
+                        <div><input type="radio" id="q1c" name="q1" value="c"><label for="q1c" class="ml-2">c) Fortalecimento econômico através da soma de esforços.</label></div>
+                        <div><input type="radio" id="q1d" name="q1" value="d"><label for="q1d" class="ml-2">d) Adesão voluntária e livre.</label></div>
+                    </div></div>
+                    <!-- Q2 -->
+                    <div class="question-block"><p class="font-semibold mb-2">2. O texto afirma que o cooperativismo surgiu no contexto da Revolução Industrial (século XIX). Isso sugere que o movimento foi uma resposta a quais condições da época?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q2a" name="q2" value="a"><label for="q2a" class="ml-2">a) Ao excesso de leis de proteção ao trabalhador.</label></div>
+                        <div><input type="radio" id="q2b" name="q2" value="b"><label for="q2b" class="ml-2">b) À exploração da mão de obra e à busca por melhores condições de vida.</label></div>
+                        <div><input type="radio" id="q2c" name="q2" value="c"><label for="q2c" class="ml-2">c) Ao fortalecimento dos pequenos artesãos contra as grandes fábricas.</label></div>
+                        <div><input type="radio" id="q2d" name="q2" value="d"><label for="q2d" class="ml-2">d) À falta de produtos no mercado para os consumidores.</label></div>
+                    </div></div>
+                    <!-- Q3 -->
+                    <div class="question-block"><p class="font-semibold mb-2">3. A cooperativa de Rochdale (1844) é um marco histórico. De acordo com o texto, qual foi sua principal contribuição para o movimento cooperativista?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q3a" name="q3" value="a"><label for="q3a" class="ml-2">a) Foi a primeira a atuar no setor agropecuário.</label></div>
+                        <div><input type="radio" id="q3b" name="q3" value="b"><label for="q3b" class="ml-2">b) Foi a primeira cooperativa a ser fundada no Brasil.</label></div>
+                        <div><input type="radio" id="q3c" name="q3" value="c"><label for="q3c" class="ml-2">c) Foi criada por imigrantes para fortalecer sua comunidade.</label></div>
+                        <div><input type="radio" id="q3d" name="q3" value="d"><label for="q3d" class="ml-2">d) Definiu regras e princípios que serviram de modelo para outras cooperativas.</label></div>
+                    </div></div>
+                    <!-- Q4 -->
+                    <div class="question-block"><p class="font-semibold mb-2">4. Ao analisar a origem do cooperativismo no Paraná, o texto destaca o papel dos imigrantes. Qual das alternativas abaixo exemplifica corretamente essa influência?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q4a" name="q4" value="a"><label for="q4a" class="ml-2">a) A criação da cooperativa Svitlo por imigrantes ucranianos em União da Vitória.</label></div>
+                        <div><input type="radio" id="q4b" name="q4" value="b"><label for="q4b" class="ml-2">b) A fundação da primeira cooperativa de crédito em Nova Petrópolis (RS).</label></div>
+                        <div><input type="radio" id="q4c" name="q4" value="c"><label for="q4c" class="ml-2">c) A união de 40 cooperativas de mate na Federação das Cooperativas de Mate Ltda.</label></div>
+                        <div><input type="radio" id="q4d" name="q4" value="d"><label for="q4d" class="ml-2">d) A experiência da Vila Agrícola Tereza Cristina, inspirada no socialismo utópico.</label></div>
+                    </div></div>
+                    <!-- Q5 -->
+                    <div class="question-block"><p class="font-semibold mb-2">5. O texto descreve as funções das cooperativas agropecuárias. Com base nisso, pode-se concluir que o papel principal delas é:</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q5a" name="q5" value="a"><label for="q5a" class="ml-2">a) Apenas realizar ações sociais para os membros.</label></div>
+                        <div><input type="radio" id="q5b" name="q5" value="b"><label for="q5b" class="ml-2">b) Organizar os produtores para que possam competir no mercado de forma mais justa.</label></div>
+                        <div><input type="radio" id="q5c" name="q5" value="c"><label for="q5c" class="ml-2">c) Substituir o trabalho dos pequenos produtores por tecnologia.</label></div>
+                        <div><input type="radio" id="q5d" name="q5" value="d"><label for="q5d" class="ml-2">d) Emprestar dinheiro para os cooperados a juros baixos.</label></div>
+                    </div></div>
+                    <!-- Q6 -->
+                    <div class="question-block"><p class="font-semibold mb-2">6. O dado "12 das 20 maiores do Brasil estão no estado [Paraná]" indica que:</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q6a" name="q6" value="a"><label for="q6a" class="ml-2">a) O Paraná tem o maior número de cooperados do país.</label></div>
+                        <div><input type="radio" id="q6b" name="q6" value="b"><label for="q6b" class="ml-2">b) As cooperativas do Paraná são as que mais exportam.</label></div>
+                        <div><input type="radio" id="q6c" name="q6" value="c"><label for="q6c" class="ml-2">c) O modelo cooperativista agropecuário do Paraná é economicamente muito relevante no cenário nacional.</label></div>
+                        <div><input type="radio" id="q6d" name="q6" value="d"><label for="q6d" class="ml-2">d) Existem apenas 20 grandes cooperativas agropecuárias no Brasil.</label></div>
+                    </div></div>
+                    <!-- Q7 -->
+                    <div class="question-block"><p class="font-semibold mb-2">7. O texto menciona a distribuição de R$ 6,158 bilhões em "sobras" aos cooperados em 2023. Essa prática econômica demonstra que:</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q7a" name="q7" value="a"><label for="q7a" class="ml-2">a) As cooperativas pagam salários muito altos aos seus funcionários.</label></div>
+                        <div><input type="radio" id="q7b" name="q7" value="b"><label for="q7b" class="ml-2">b) O governo do Paraná subsidia fortemente as cooperativas.</label></div>
+                        <div><input type="radio" id="q7c" name="q7" value="c"><label for="q7c" class="ml-2">c) As cooperativas são obrigadas a doar parte de seus lucros.</label></div>
+                        <div><input type="radio" id="q7d" name="q7" value="d"><label for="q7d" class="ml-2">d) Os resultados financeiros positivos são compartilhados com os membros, fortalecendo a economia local.</label></div>
+                    </div></div>
+                    <!-- Q8 -->
+                    <div class="question-block"><p class="font-semibold mb-2">8. Um dos princípios do cooperativismo citados é a "gestão democrática". Isso significa que, dentro de uma cooperativa:</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q8a" name="q8" value="a"><label for="q8a" class="ml-2">a) Os membros participam das decisões importantes.</label></div>
+                        <div><input type="radio" id="q8b" name="q8" value="b"><label for="q8b" class="ml-2">b) Apenas os fundadores têm direito a voto.</label></div>
+                        <div><input type="radio" id="q8c" name="q8" value="c"><label for="q8c" class="ml-2">c) Todas as decisões são tomadas pelo presidente.</label></div>
+                        <div><input type="radio" id="q8d" name="q8" value="d"><label for="q8d" class="ml-2">d) O governo indica os diretores da cooperativa.</label></div>
+                    </div></div>
+                    <!-- Q9 -->
+                    <div class="question-block"><p class="font-semibold mb-2">9. O texto informa que a primeira cooperativa agropecuária do Brasil surgiu em 1906, enquanto a primeira do Paraná foi em 1925. O que essa diferença de datas sugere?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q9a" name="q9" value="a"><label for="q9a" class="ml-2">a) Que o Paraná não tinha vocação para a agricultura no início do século XX.</label></div>
+                        <div><input type="radio" id="q9b" name="q9" value="b"><label for="q9b" class="ml-2">b) Que o movimento cooperativista chegou ao Paraná um pouco depois de se estabelecer em outras regiões do Brasil.</label></div>
+                        <div><input type="radio" id="q9c" name="q9" value="c"><label for="q9c" class="ml-2">c) Que as cooperativas do Paraná se desenvolveram mais rapidamente que as de outros estados.</label></div>
+                        <div><input type="radio" id="q9d" name="q9" value="d"><label for="q9d" class="ml-2">d) Que a cooperativa do Paraná foi uma dissidência da cooperativa do Rio Grande do Sul.</label></div>
+                    </div></div>
+                    <!-- Q10 -->
+                    <div class="question-block"><p class="font-semibold mb-2">10. Ao afirmar que as cooperativas são as "principais empregadoras em ~130 cidades", o texto ressalta qual impacto do cooperativismo no Paraná?</p><div class="space-y-1 ml-4">
+                        <div><input type="radio" id="q10a" name="q10" value="a"><label for="q10a" class="ml-2">a) A modernização do campo e a melhoria da qualidade dos produtos.</label></div>
+                        <div><input type="radio" id="q10b" name="q10" value="b"><label for="q10b" class="ml-2">b) A forte influência política das cooperativas nessas cidades.</label></div>
+                        <div><input type="radio" id="q10c" name="q10" value="c"><label for="q10c" class="ml-2">c) A sua importância fundamental para a geração de empregos e renda nas economias locais.</label></div>
+                        <div><input type="radio" id="q10d" name="q10" value="d"><label for="q10d" class="ml-2">d) A concentração de toda a atividade econômica do estado nas mãos das cooperativas.</label></div>
+                    </div></div>
+                </div>
+            </section>
+
+            <!-- Seção 2: Verdadeiro ou Falso -->
+            <section id="tf-section">
+                <h2 class="text-2xl font-bold border-b-2 border-green-500 pb-2 mb-4 text-gray-700 dark:text-gray-200">2. Questões de Verdadeiro (V) ou Falso (F)</h2>
+                <div class="space-y-4">
+                    <div class="question-block-tf flex items-center"><div class="flex items-center mr-4"><input type="radio" id="q11t" name="q11" value="true"><label for="q11t" class="ml-2">V</label><input type="radio" id="q11f" name="q11" value="false" class="ml-4"><label for="q11f" class="ml-2">F</label></div><p>( ) As cooperativas visam o lucro individual dos dirigentes.</p></div>
+                    <div class="question-block-tf flex items-center"><div class="flex items-center mr-4"><input type="radio" id="q12t" name="q12" value="true"><label for="q12t" class="ml-2">V</label><input type="radio" id="q12f" name="q12" value="false" class="ml-4"><label for="q12f" class="ml-2">F</label></div><p>( ) No Paraná, a primeira experiência de cooperativismo ocorreu com colonos franceses em 1847.</p></div>
+                    <div class="question-block-tf flex items-center"><div class="flex items-center mr-4"><input type="radio" id="q13t" name="q13" value="true"><label for="q13t" class="ml-2">V</label><input type="radio" id="q13f" name="q13" value="false" class="ml-4"><label for="q13f" class="ml-2">F</label></div><p>( ) A Sociedade Cooperativista de Consumo Svitlo foi criada por imigrantes italianos.</p></div>
+                    <div class="question-block-tf flex items-center"><div class="flex items-center mr-4"><input type="radio" id="q14t" name="q14" value="true"><label for="q14t" class="ml-2">V</label><input type="radio" id="q14f" name="q14" value="false" class="ml-4"><label for="q14f" class="ml-2">F</label></div><p>( ) Em 2023, as cooperativas distribuíram mais de R$ 6 bilhões em sobras aos cooperados no Paraná.</p></div>
+                    <div class="question-block-tf flex items-center"><div class="flex items-center mr-4"><input type="radio" id="q15t" name="q15" value="true"><label for="q15t" class="ml-2">V</label><input type="radio" id="q15f" name="q15" value="false" class="ml-4"><label for="q15f" class="ml-2">F</label></div><p>( ) As cooperativas agropecuárias atuam apenas na venda da produção, sem oferecer assistência técnica.</p></div>
+                </div>
+            </section>
+
+            <!-- Seção 3: Completar -->
+            <section>
+                <h2 class="text-2xl font-bold border-b-2 border-green-500 pb-2 mb-4 text-gray-700 dark:text-gray-200">3. Questões de Completar</h2>
+                <div class="space-y-4 text-lg" id="fill-in-section">
+                    <p>16. Cooperar significa <input type="text" id="q16" class="fill-in-input" style="width: 180px;"> para alcançar objetivos comuns.</p>
+                    <p>17. Entre os princípios do cooperativismo estão: <input type="text" id="q17" class="fill-in-input" style="width: 200px;">, gestão democrática e intercooperação.</p>
+                    <p>18. A primeira cooperativa do mundo surgiu em <input type="text" id="q18_1" class="fill-in-input">, no ano de <input type="text" id="q18_2" class="fill-in-input" style="width: 80px;">.</p>
+                    <p>19. A primeira cooperativa registrada no Brasil foi em <input type="text" id="q19_1" class="fill-in-input" style="width: 80px;">, no estado de <input type="text" id="q19_2" class="fill-in-input">.</p>
+                    <p>20. A primeira cooperativa de crédito no Brasil surgiu em <input type="text" id="q20_1" class="fill-in-input" style="width: 80px;">, no estado de <input type="text" id="q20_2" class="fill-in-input" style="width: 200px;">.</p>
+                    <p>21. A primeira cooperativa agropecuária brasileira foi criada em <input type="text" id="q21_1" class="fill-in-input" style="width: 80px;">, em <input type="text" id="q21_2" class="fill-in-input" style="width: 200px;">.</p>
+                    <p>22. A experiência da Vila Agrícola Tereza Cristina, em 1847, foi inspirada no socialismo <input type="text" id="q22" class="fill-in-input">.</p>
+                    <p>23. A cooperativa Frísia, no Paraná, teve origem em <input type="text" id="q23_1" class="fill-in-input">, no ano de <input type="text" id="q23_2" class="fill-in-input" style="width: 80px;">.</p>
+                    <p>24. Em 2023, o PR contava com <input type="text" id="q24_1" class="fill-in-input" style="width: 60px;"> coop. agropecuárias, <input type="text" id="q24_2" class="fill-in-input" style="width: 60px;"> mil associados e quase <input type="text" id="q24_3" class="fill-in-input" style="width: 60px;"> mil funcionários.</p>
+                    <p>25. Aproximadamente <input type="text" id="q25" class="fill-in-input" style="width: 60px;">% da população do Paraná tem algum vínculo com cooperativas.</p>
+                </div>
+            </section>
+
+            <!-- Seção 4: Respostas Subjetivas -->
+            <section>
+                <h2 class="text-2xl font-bold border-b-2 border-green-500 pb-2 mb-4 text-gray-700 dark:text-gray-200">4. Questões Subjetivas</h2>
+                <div class="space-y-6">
+                    <div><label for="q26" class="block font-semibold mb-2">26. Explique, com suas palavras, quais são os benefícios que o cooperativismo traz para os produtores e para a comunidade.</label><textarea id="q26" rows="4" class="w-full p-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea></div>
+                    <div><label for="q27" class="block font-semibold mb-2">27. Descreva a importância histórica da cooperativa de Rochdale para o movimento cooperativista mundial.</label><textarea id="q27" rows="4" class="w-full p-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea></div>
+                    <div><label for="q28" class="block font-semibold mb-2">28. Por que as cooperativas agropecuárias são fundamentais para os pequenos produtores rurais?</label><textarea id="q28" rows="4" class="w-full p-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea></div>
+                    <div><label for="q29" class="block font-semibold mb-2">29. Cite exemplos de cooperativas paranaenses formadas por imigrantes e explique como elas contribuíram para o crescimento do setor.</label><textarea id="q29" rows="4" class="w-full p-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea></div>
+                    <div><label for="q30" class="block font-semibold mb-2">30. Qual é o impacto econômico e social das cooperativas agroindustriais no Paraná atualmente?</label><textarea id="q30" rows="4" class="w-full p-2 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea></div>
+                </div>
+            </section>
+
+            <div class="text-center pt-6">
+                <button onclick="generateReport()" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 shadow-lg hover:shadow-xl text-lg">
+                    Gerar Relatório
+                </button>
+            </div>
+        </main>
+
+        <section id="report" class="hidden mt-10">
+            <div id="report-content" class="bg-white dark:bg-gray-800 p-6 sm:p-10 rounded-2xl shadow-2xl border-t-8 border-green-600">
+                <!-- O conteúdo do relatório será injetado aqui -->
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const correctAnswers = {
+            q1: 'c', q2: 'b', q3: 'd', q4: 'a', q5: 'b', q6: 'c', q7: 'd', q8: 'a', q9: 'b', q10: 'c',
+            q11: 'false', q12: 'true', q13: 'false', q14: 'true', q15: 'false',
+            q16: 'agir em conjunto', q17: 'adesão voluntária', q18_1: 'rochdale', q18_2: '1844',
+            q19_1: '1889', q19_2: 'minas gerais', q20_1: '1902', q20_2: 'rio grande do sul',
+            q21_1: '1906', q21_2: 'rio grande do sul', q22: 'utópico', q23_1: 'castro', q23_2: '1925',
+            q24_1: '62', q24_2: '215', q24_3: '110', q25: '68'
+        };
+
+        function printReport() {
+            window.print();
+        }
+
+        function generateReport() {
+            const studentName = document.getElementById('studentName').value;
+            const trimestre = document.getElementById('trimestre').value;
+
+            if (!studentName.trim()) {
+                const nameInput = document.getElementById('studentName');
+                nameInput.focus();
+                nameInput.classList.add('border-red-500', 'ring-red-500');
+                nameInput.placeholder = "Por favor, preencha seu nome primeiro!";
+                return;
+            }
+            document.getElementById('studentName').classList.remove('border-red-500', 'ring-red-500');
+
+            let reportHTML = '';
+            let score = 0;
+            const totalObjective = 30;
+
+            const getUserAnswer = (id) => document.getElementById(id)?.value.trim().toLowerCase() || null;
+
+            // --- CABEÇALHO DO RELATÓRIO ---
+            reportHTML += `
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold uppercase text-gray-800 dark:text-gray-200">Relatório de Desempenho</h2>
+                    <p class="text-md text-gray-600 dark:text-gray-400">Colégio Estadual do Campo Jorgina Batista de Paula</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8 text-sm border-y-2 dark:border-gray-700 py-4">
+                    <div><strong>ALUNO(A):</strong><br>${studentName}</div>
+                    <div><strong>PROFESSOR:</strong><br>JOÃO PAULO</div>
+                    <div><strong>DISCIPLINA:</strong><br>História Econômica do Paraná</div>
+                    <div><strong>TRIMESTRE:</strong><br>${trimestre || 'Não preenchido'}</div>
+                </div>
+                <div class="bg-green-100 dark:bg-gray-700 border-l-4 border-green-500 p-4 rounded-r-lg mb-8">
+                    <h3 class="font-bold text-lg text-green-800 dark:text-green-300">Resultado Final</h3>
+                    <p class="text-2xl font-bold text-gray-800 dark:text-gray-200">Pontuação (respostas objetivas): <span class="text-green-600">${'SCORE_PLACEHOLDER'}</span> de ${totalObjective}</p>
+                </div>
+            `;
+
+            let detailsHTML = '';
+
+            // --- Seção 1: Marque X ---
+            detailsHTML += '<h3 class="text-xl font-bold mt-4 border-b dark:border-gray-600 pb-2">1. Questões de Marque X</h3>';
+            const mcqSection = document.getElementById('mcq-section');
+            const mcqQuestions = mcqSection.querySelectorAll('.question-block');
+            
+            mcqQuestions.forEach((questionElement, index) => {
+                const i = index + 1;
+                const questionText = questionElement.querySelector('p').innerText;
+                const radio = document.querySelector(`input[name="q${i}"]:checked`);
+                detailsHTML += `<div class="py-2"><p class="font-semibold">${questionText}</p>`;
+                if (radio) {
+                    const isCorrect = radio.value === correctAnswers[`q${i}`];
+                    if (isCorrect) {
+                        score++;
+                        detailsHTML += `<p class="correct-answer text-sm">✓ Correto!</p>`;
+                    } else {
+                        const userAnswerText = document.querySelector(`label[for="${radio.id}"]`).innerText;
+                        detailsHTML += `<p class="incorrect-answer text-sm">✗ Incorreto. Sua resposta: <span>${userAnswerText}</span></p>`;
+                    }
+                } else {
+                    detailsHTML += `<p class="incorrect-answer text-sm">✗ Você não respondeu.</p>`;
+                }
+                detailsHTML += '</div>';
+            });
+
+            // --- Seção 2: Verdadeiro ou Falso ---
+            detailsHTML += '<h3 class="text-xl font-bold mt-6 border-b dark:border-gray-600 pb-2">2. Questões de Verdadeiro (V) ou Falso (F)</h3>';
+            const tfSection = document.getElementById('tf-section');
+            const tfQuestions = tfSection.querySelectorAll('.question-block-tf');
+
+            tfQuestions.forEach((questionElement, index) => {
+                const i = index + 11;
+                const questionText = questionElement.querySelector('p').innerText;
+                const radio = document.querySelector(`input[name="q${i}"]:checked`);
+                detailsHTML += `<div class="py-2"><p class="font-semibold">${questionText}</p>`;
+                if (radio) {
+                    const isCorrect = radio.value === correctAnswers[`q${i}`];
+                    if (isCorrect) {
+                        score++;
+                        detailsHTML += `<p class="correct-answer text-sm">✓ Correto! Sua resposta: ${radio.value === 'true' ? 'V' : 'F'}</p>`;
+                    } else {
+                        detailsHTML += `<p class="incorrect-answer text-sm">✗ Incorreto. Sua resposta: <span>${radio.value === 'true' ? 'V' : 'F'}</span></p>`;
+                    }
+                } else {
+                    detailsHTML += `<p class="incorrect-answer text-sm">✗ Você não respondeu.</p>`;
+                }
+                detailsHTML += '</div>';
+            });
+
+
+            // --- Seção 3: Completar ---
+            detailsHTML += '<h3 class="text-xl font-bold mt-6 border-b dark:border-gray-600 pb-2">3. Questões de Completar</h3>';
+            const fillInQuestions = document.querySelectorAll('#fill-in-section > p');
+            fillInQuestions.forEach(p => {
+                const pClone = p.cloneNode(true);
+                const inputsInClone = Array.from(pClone.querySelectorAll('input'));
+                let isCorrect = true;
+                
+                inputsInClone.forEach(input => {
+                    const originalInputId = input.id;
+                    const originalInputElement = document.getElementById(originalInputId);
+                    const userAnswerRaw = originalInputElement.value || '___';
+                    const userAnswerNormalized = getUserAnswer(originalInputId);
+                    const correctAnswer = correctAnswers[originalInputId];
+
+                    if (userAnswerNormalized !== correctAnswer) {
+                        isCorrect = false;
+                    }
+                    
+                    const strongElement = document.createElement('strong');
+                    strongElement.className = 'text-green-600 dark:text-green-400 font-normal';
+                    strongElement.textContent = userAnswerRaw;
+                    input.parentNode.replaceChild(strongElement, input);
+                });
+
+                detailsHTML += `<div class="py-2"><p class="text-lg">${pClone.innerHTML}</p>`;
+                if (isCorrect) {
+                    score += inputsInClone.length;
+                    detailsHTML += `<p class="correct-answer text-sm">✓ Correto!</p>`;
+                } else {
+                    detailsHTML += `<p class="incorrect-answer text-sm">✗ Incorreto.</p>`;
+                }
+                detailsHTML += `</div>`;
+            });
+
+            // --- Seção 4: Respostas Subjetivas ---
+            detailsHTML += '<h3 class="text-xl font-bold mt-6 border-b dark:border-gray-600 pb-2">4. Questões Subjetivas</h3>';
+            for (let i = 26; i <= 30; i++) {
+                const label = document.querySelector(`label[for="q${i}"]`);
+                const answer = document.getElementById(`q${i}`).value;
+                detailsHTML += `<div class="py-2"><p class="font-semibold">${label.innerText}</p><p class="pl-2 border-l-2 dark:border-gray-600 text-gray-700 dark:text-gray-300"><em>${answer || 'Não respondido.'}</em></p></div>`;
+            }
+
+            // Insere a pontuação final no cabeçalho
+            reportHTML = reportHTML.replace('SCORE_PLACEHOLDER', score);
+            
+            // Junta o cabeçalho com os detalhes
+            reportHTML += detailsHTML;
+
+            // Botão de Imprimir
+            reportHTML += `<div class="text-center mt-10 no-print"><button onclick="printReport()" class="bg-gray-600 hover:bg-gray-700 text-white font-bold py-2 px-6 rounded-lg transition duration-300">Imprimir Relatório</button></div>`;
+
+            // Display report
+            const reportSection = document.getElementById('report');
+            const reportContent = document.getElementById('report-content');
+            document.getElementById('activity-form').classList.add('hidden');
+            reportContent.innerHTML = reportHTML;
+            reportSection.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
